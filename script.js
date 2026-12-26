@@ -5,6 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // Mobile menu toggle
+  //test mdec
   const menuToggle = document.getElementById("menuToggle");
   const mobileMenu = document.getElementById("mobileMenu");
   if (menuToggle && mobileMenu) {
